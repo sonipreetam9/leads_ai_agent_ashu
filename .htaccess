@@ -1,0 +1,4 @@
+# Database file ko browser se download hone se rokta hai
+<FilesMatch "\.(sqlite|sqlite3|db)$">
+    Require all denied
+</FilesMatch>
